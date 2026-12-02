@@ -172,6 +172,8 @@ Preprocessing clean-up actions:
 - Each function is defined as a unique `AppHash`
 - Filter for invocations within user defined interval.
 
+In preparation for sub-sampling, the preprocessed trace is passed through `preprocess2021` in Sampler. A 'no-deduplicate' flag is set to prevent deduplication. This is because the duplicate rows in IBM2026 are deemed to be valid invocations with low granularity.
+
 The trace has no `memory use` field. A surrogate value of 200MB is used for each invocation. We use this value as it was empirically found to be the average memory value in the Azure2019 trace.
 
 
