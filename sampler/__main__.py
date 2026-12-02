@@ -316,7 +316,7 @@ def main():
         required=False,
         action=argparse.BooleanOptionalAction, 
         default=True,
-        help='Perform deduplication of input Azure2021 trace. Unset if duplicate invocations are valid.'
+        help='Perform deduplication of input Azure2021 trace. To be unset if duplicate invocations are valid.'
     )
 
     ####################################################

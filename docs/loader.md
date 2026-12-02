@@ -178,14 +178,12 @@ To run `IBM2026` functions, the trace must be preprocessed and converted to an e
 # Extract excerpt (60 minutes starting from 1 hr) and convert 
 $ python -m sampler preprocessIBM2026 -t data/traces/ibm2026 -o data/traces/ibm2026/output -s 00:01:00 -dur 60
 ```
-The trace is now in the `Azure2021` format, and can be optionally sub-sampled further, following the instructions in [Azure2021](sampler.md##using-azure2021-traces). Finally, run the following to load the trace:
+The trace is now in the `Azure2021` format, and can be optionally sub-sampled further, following the instructions in [IBM2026 sampler documentation](sampler.md#using-ibm2026-traces). It includes information about the conversion and expected directory format of `data/traces/ibm2026`. Finally, run the following to load the trace:
 
 ```bash
 # Run as Azure2021, Ensure to modify 'TracePath' in the .json to the resultant 'data/traces/ibm2026/output/IBM2026AsAzure2021.csv'
 $ go run cmd/loader.go --config cmd/config_knative2021_trace.json
 ```
-
-For information about this conversion and the expected directory format of `data/traces/ibm2026`, please refer to the [IBM2026 sampler documentation](sampler.md#using-ibm-2026-traces) in `sampler.md`.
 
 ### Additional settings
 Additionally, one can specify log verbosity argument as `--verbosity [info, debug, trace]`. The default value is `info`.
