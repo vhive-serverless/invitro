@@ -33,7 +33,7 @@ jobs:
         run: sudo apt update && sudo apt install libsnmp-dev
 
       - name: Lint with golangci-lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           working-directory: ${{ matrix.dir }}
           args: --timeout 5m
